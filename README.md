@@ -1,5 +1,7 @@
 # DayPatch
 
+[![CI](https://github.com/sathiyalabs/daypatch/actions/workflows/ci.yml/badge.svg)](https://github.com/sathiyalabs/daypatch/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 DayPatch is a student planner for the evenings that go off schedule. Give it your tasks, deadlines, fixed commitments and stop time. It lays out the work that fits and tells you how many minutes still need a home.
 
 [Open the live planner](https://daypatch-student-orbit.sathiyalabs2606.chatgpt.site/) · [Read the scheduling engine](lib/planner.ts) · [Browse the tests](tests)
